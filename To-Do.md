@@ -5,11 +5,13 @@
 * Verificare le versioni.
 
 Documenti da consegnare:
-* Ambito di lavoro (*Stato:* Versione: Ok, Inviabile: true);
-* Glossario (*Stato*: Versione: Ok, Inviabile: true);
-* CM (*Stato*: Versione: Ok, Inviabile: true);
+* Ambito di lavoro (*Stato:* Versione: Ok, Inviabile: true); VER 
+* Glossario (*Stato*: Versione: Ok, Inviabile: true); VER
+* CM (*Stato*: Versione: Ok, Inviabile: true); VER
 * Documento di avanzamento (*Stato*: Versione: da portare a 0.1, Inviabile: false, Note: Cambiare anche il nome del file);
-* Verbale/i di interazione con il cliente (*Stato*: NON verificato);
-* Documento dei Requisiti (*Stato*: NON verificato);
-* Analisi dei Requisiti (*Stato*: NON verificato);
-* Documento di Progetto (*Stato*: NON verificato);
+* Verbale/i di interazione con il cliente (*Stato*: Date: da modificare, Inviabile: true);
+* Documento dei Requisiti (*Stato*: Versione: Ok, Inviabile: true); VER
+* Analisi dei Requisiti (*Stato*: Versione: da portare a 0.2, Note: rimuovere glossario);
+* Documento di Progetto (*Stato*: Versione: Ok, Inviabile: true); VER
+
+> VER indica verificato e pronto all'invio.
