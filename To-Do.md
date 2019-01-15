@@ -1,6 +1,6 @@
 # Elementi da fare/completare/aggiornare
 
-* Documento del database;
+* Documento del database (Completare);
 * Documento di interazione;
 * Test dei requisiti;
 * Test chain (?);
