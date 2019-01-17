@@ -15,7 +15,6 @@ Documenti da consegnare:
 * Documento della base di dati (*Stato*: Versione: Ok, Inviabile: true); VER
 * Documento di avanzamento (*Stato*: Versione: Ok, Inviabile: true); VER
 * CM (*Stato*: Versione: Ok, Inviabile: true); VER
-
-* Test dei Requisiti (*Stato*: Da fare);
+* Test dei Requisiti (*Stato*: Versione: Ok, Inviabile: true); VER
 
 > VER indica verificato e pronto all'invio.
