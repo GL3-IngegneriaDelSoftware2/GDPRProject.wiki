@@ -1,20 +1,17 @@
 # Elementi da fare/completare/aggiornare
 
-* Documento di interazione;
-* Test dei requisiti;
-* Test chain (?);
-* Strutture Dati in DocProgetto;
+* Aggiornare DocBaseDati con i nuovi criteri di nominazione
 
 Documenti da consegnare:
-* Ambito di lavoro (*Stato:* Versione: Ok, Inviabile: true); VER 
-* Glossario (*Stato*: Versione: Ok, Inviabile: true); VER
-* Verbale/i di interazione con il cliente (*Stato*: Date: Ok, Inviabile: true); VER
-* Documento di interazione (*Stato*: Versione: Ok, Inviabile: true); VER
-* Documento dei Requisiti (*Stato*: Versione: Ok, Inviabile: true); VER
-* Documento di Progetto (*Stato*: Versione: Ok, Inviabile: true); VER
-* Documento della base di dati (*Stato*: Versione: Ok, Inviabile: true); VER
-* Documento di avanzamento (*Stato*: Versione: Ok, Inviabile: true); VER
-* CM (*Stato*: Versione: Ok, Inviabile: true); VER
-* Test dei Requisiti (*Stato*: Versione: Ok, Inviabile: true); VER
+* Ambito di lavoro (*Stato:* Versione: , Inviabile: );
+* Glossario (*Stato*: Versione: , : );
+* Verbale/i di interazione con il cliente (*Stato*: Date: , Inviabile: );
+* Documento di interazione (*Stato*: Versione: , Inviabile: );
+* Documento dei Requisiti (*Stato*: Versione: , Inviabile: );
+* Documento di Progetto (*Stato*: Versione: , Inviabile: );
+* Documento della base di dati (*Stato*: Versione: , Inviabile: );
+* Documento di avanzamento (*Stato*: Versione: , Inviabile: );
+* CM (*Stato*: Versione: , Inviabile: );
+* Test dei Requisiti (*Stato*: Versione: , Inviabile: );
 
 > VER indica verificato e pronto all'invio.
