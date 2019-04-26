@@ -1,17 +1,12 @@
-# Elementi da fare/completare/aggiornare
+# Luca B
+* Raggruppare tempi di lavoro per attività;
+* Sistemare notifiche;
+* Refactoring librerie;
 
-* Aggiornare DocBaseDati con i nuovi criteri di nominazione
+# Luca P
+* Aggiornare CM;
+* Ispezione codice;
 
-Documenti da consegnare:
-* Ambito di lavoro (*Stato:* Versione: , Inviabile: );
-* Glossario (*Stato*: Versione: , : );
-* Verbale/i di interazione con il cliente (*Stato*: Date: , Inviabile: );
-* Documento di interazione (*Stato*: Versione: , Inviabile: );
-* Documento dei Requisiti (*Stato*: Versione: , Inviabile: );
-* Documento di Progetto (*Stato*: Versione: , Inviabile: );
-* Documento della base di dati (*Stato*: Versione: , Inviabile: );
-* Documento di avanzamento (*Stato*: Versione: , Inviabile: );
-* CM (*Stato*: Versione: , Inviabile: );
-* Test dei Requisiti (*Stato*: Versione: , Inviabile: );
+# Gianluca
+* Cocomo;
 
-> VER indica verificato e pronto all'invio.
