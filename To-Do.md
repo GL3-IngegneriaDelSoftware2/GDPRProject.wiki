@@ -5,9 +5,9 @@
 
 # Luca P
 * Aggiornare CM;
-* Aggiornare manuale utente;
-* Ispezione codice
+* Aggiornare manuale utente
 
 # Gianluca
-* Cocomo (datato)
+* Cocomo (datato);
+* Ispezione codice
 
