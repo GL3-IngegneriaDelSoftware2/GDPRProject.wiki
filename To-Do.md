@@ -1,12 +1,13 @@
 # Luca B
 * Raggruppare tempi di lavoro per attività;
 * Sistemare notifiche;
-* Refactoring librerie;
+* Refactoring librerie
 
 # Luca P
 * Aggiornare CM;
-* Ispezione codice;
+* Aggiornare manuale utente;
+* Ispezione codice
 
 # Gianluca
-* Cocomo;
+* Cocomo (datato)
 
