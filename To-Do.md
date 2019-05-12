@@ -8,7 +8,6 @@
 # Luca P
 * Aggiornare manuale utente;
 * Modifica e cancellazione eventi; 
-* Aggiungere tipologia di utente;
 
 # Gianluca
 * Modificare documenti dove vengono specificate le funzioni dell'utente interno, come ad es. DocProgetto, etc.;
