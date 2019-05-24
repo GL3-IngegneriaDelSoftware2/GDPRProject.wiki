@@ -1,7 +1,7 @@
 # Luca B
 * Aggiungere ora agli eventi;
-  * Modificare DB;
-  * Aggiornare Documento DB;
+  * Modificare DB; OK
+  * Aggiornare Documento DB; OK
 * Preavviso notifica;
   * Modificare l'attivazione anticipandola della quantità del preavviso;
   * Testare la funzionalità;
