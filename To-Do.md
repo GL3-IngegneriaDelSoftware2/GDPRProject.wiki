@@ -8,7 +8,6 @@
 * Decidere ordine di apparizione notifiche priorità alta;
 * Gestione notifiche priorità medio-alta, alta;
   * Modificare notifica di priorità alta, non più bloccante;
-* Modificare documento DB aggiungendo tipologia utente (u_is_admin -> boolean);
 * Al click delle Rich Esercizio, Databreach -> POST a un file PHP con dati del data breach etc. Crea evento con dati falsi e comprende TUTTI gli utenti;
 
 # Luca P
