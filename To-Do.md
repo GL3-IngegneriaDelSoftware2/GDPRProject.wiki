@@ -16,6 +16,5 @@
 
 # Gianluca
 * Modificare documenti dove vengono specificate le funzioni dell'utente interno, come ad es. DocProgetto, etc.;
-* Test sugli utenti (alla "Chittaro-way", cioè cronometra azioni, non aiutare, vedi dove ci sono dubbi etc);
+* Test sugli utenti (cronometra azioni, non aiutare, vedi dove ci sono dubbi etc);
 *
-* ...
