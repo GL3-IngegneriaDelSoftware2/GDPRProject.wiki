@@ -11,10 +11,9 @@
 * Al click delle Rich Esercizio, Databreach -> POST a un file PHP con dati del data breach etc. Crea evento con dati falsi e comprende TUTTI gli utenti;
 
 # Luca P
+* Inserire campo is_admin;
+* Mostrare su fullcalendar solo gli eventi dell'utente attuale o tutti se è admin;
 * Aggiornare manuale utente;
-* Modifica e cancellazione eventi; 
 
 # Gianluca
-* Modificare documenti dove vengono specificate le funzioni dell'utente interno, come ad es. DocProgetto, etc.;
-* Test sugli utenti (cronometra azioni, non aiutare, vedi dove ci sono dubbi etc);
 *
